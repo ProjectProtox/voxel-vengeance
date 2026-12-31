@@ -1,0 +1,5 @@
+.godot/
+.tools/
+build/*.pck
+build/*.tmp
+*.log
